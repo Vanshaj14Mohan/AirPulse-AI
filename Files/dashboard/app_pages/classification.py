@@ -63,7 +63,6 @@ def show_classification():
         countries = sorted(
             original_df["country"].dropna().unique()
         )
-
         selected_country = st.selectbox(
             "🌍 Select Country",
             countries,
