@@ -50,6 +50,7 @@ def show_classification():
     # ======================================================
     # LOCATION INFORMATION
     # ======================================================
+
     st.subheader("📍 Location Information")
     col1, col2 = st.columns(2)
 
